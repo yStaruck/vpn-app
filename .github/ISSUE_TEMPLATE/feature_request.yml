@@ -1,0 +1,34 @@
+name: Sugestão de funcionalidade
+description: Uma ideia para melhorar o projeto
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qual problema isso resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: Como você imagina a solução? Prefira algo pequeno e leve.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Túnel WireGuard
+        - Kill switch
+        - Split tunneling
+        - Segurança/chaves
+        - Interface/bandeja
+        - Documentação
+        - Outra
