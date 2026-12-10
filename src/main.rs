@@ -3,7 +3,10 @@ mod config;
 use config::Profile;
 
 fn main() {
-    println!("vpn-app {}: placeholder (planning skeleton)", env!("CARGO_PKG_VERSION"));
+    println!(
+        "vpn-app {}: placeholder (planning skeleton)",
+        env!("CARGO_PKG_VERSION")
+    );
 
     let demo = Profile::new("demo", "vpn.example.com:51820");
     println!("demo profile: {:?}", demo);
