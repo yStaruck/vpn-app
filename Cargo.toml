@@ -1,0 +1,19 @@
+[package]
+name = "vpn-app"
+version = "0.0.1"
+edition = "2021"
+description = "Lightweight WireGuard VPN client for Windows (planning skeleton)"
+license = "MIT"
+repository = "https://github.com/yStaruck/vpn-app"
+publish = false
+
+[dependencies]
+# Intentionally empty: add crates only when a milestone needs them.
+# Planned: windows (WFP, DPAPI), zeroize, tauri (UI milestone).
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
