@@ -32,4 +32,4 @@ Mudanças que tocam segurança (chaves, kill switch, IPC) devem atualizar `docs/
 
 ## Licença
 
-Ao contribuir, você concorda que sua contribuição será licenciada sob a licença MIT do projeto.
+Este projeto não aceita contribuições externas no momento: o código é de uso exclusivo do autor (veja [LICENSE](LICENSE)). Sugestões e relatos de bugs são bem-vindos nas issues.

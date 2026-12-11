@@ -3,7 +3,7 @@ name = "vpn-app"
 version = "0.0.1"
 edition = "2021"
 description = "Lightweight WireGuard VPN client for Windows (planning skeleton)"
-license = "MIT"
+license-file = "LICENSE"
 repository = "https://github.com/yStaruck/vpn-app"
 publish = false
 
